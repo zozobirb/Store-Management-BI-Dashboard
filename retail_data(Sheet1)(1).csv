@@ -1,0 +1,50 @@
+Time,StoreID,Location,ProductID,Product,Quantity,UnitPrice,PaymentType,TransactionID,CashierID,CashierName,StoreManager,TimeOfDay,DayOfWeek,TotalPrice
+15:29,S3,Store C,1,Tablet,3,364.22,Gift Card,TX300000,C3,Rick,Jordan,Afternoon,Saturday,1092.66
+16:53,S1,Store A,2,Printer,9,384.74,Online,TX300001,C1,Ethan,Aiden,Afternoon,Thursday,3462.66
+21:22,S9,Store I,3,Laptop,9,397.8,Debit Card,TX300002,C9,Daniel,Xavier,Evening,Friday,3580.2
+14:28,S9,Store I,4,Monitor,7,80.27,Online,TX300003,C9,Daniel,Xavier,Afternoon,Saturday,561.89
+20:00,S9,Store I,4,Monitor,10,214.03,Gift Card,TX300004,C9,Daniel,Xavier,Evening,Monday,2140.3
+21:51,S4,Store D,5,Desk,7,51.37,Cash,TX300005,C4,Ava,Elena,Evening,Thursday,359.59
+9:11,S6,Store F,4,Monitor,9,8.32,Debit Card,TX300006,C6,Larry,Tom,Morning,Sunday,74.88
+20:36,S5,Store E,6,Chair,2,188.93,Cash,TX300007,C5,Sarah,Marcus,Evening,Sunday,377.86
+16:42,S4,Store D,7,Phone,1,202.95,Credit Card,TX300008,C4,Ava,Elena,Afternoon,Friday,202.95
+19:44,S5,Store E,6,Chair,5,142.04,Online,TX300009,C5,Sarah,Marcus,Evening,Friday,710.2
+20:29,S7,Store G,4,Monitor,8,97.52,Online,TX300010,C7,Jean,Caleb,Evening,Wednesday,780.16
+12:03,S8,Store H,5,Desk,2,230.96,Online,TX300011,C8,Andrew,Isabella,Afternoon,Friday,461.92
+21:08,S5,Store E,7,Phone,8,201.35,Gift Card,TX300012,C5,Sarah,Marcus,Evening,Friday,1610.8
+15:41,S1,Store A,3,Laptop,10,40.96,Debit Card,TX300013,C1,Ethan,Aiden,Afternoon,Tuesday,409.6
+9:32,S3,Store C,4,Monitor,1,88.74,Credit Card,TX300014,C3,Rick,Jordan,Morning,Friday,88.74
+20:21,S7,Store G,2,Printer,5,362.03,Debit Card,TX300015,C7,Jean,Caleb,Evening,Thursday,1810.15
+11:12,S2,Store B,6,Chair,3,26.78,Debit Card,TX300016,C2,John,Maya,Morning,Sunday,80.34
+18:59,S2,Store B,1,Tablet,3,11.95,Credit Card,TX300017,C2,John,Maya,Evening,Saturday,35.85
+14:49,S5,Store E,5,Desk,3,267.06,Credit Card,TX300018,C5,Sarah,Marcus,Afternoon,Friday,801.18
+17:49,S8,Store H,5,Desk,3,297.14,Debit Card,TX300019,C8,Andrew,Isabella,Evening,Wednesday,891.42
+10:32,S5,Store E,2,Printer,7,206.04,Cash,TX300020,C5,Sarah,Marcus,Morning,Monday,1442.28
+14:34,S10,Store J,4,Monitor,8,289.99,Gift Card,TX300021,C10,Noah,Naomi,Afternoon,Sunday,2319.92
+21:07,S9,Store I,2,Printer,1,78.56,Online,TX300022,C9,Daniel,Xavier,Evening,Monday,78.56
+20:43,S1,Store A,7,Phone,5,341.68,Online,TX300023,C1,Ethan,Aiden,Evening,Friday,1708.4
+10:59,S7,Store G,2,Printer,5,347.45,Cash,TX300024,C7,Jean,Caleb,Morning,Tuesday,1737.25
+20:14,S6,Store F,3,Laptop,9,248.76,Online,TX300025,C6,Larry,Tom,Evening,Tuesday,2238.84
+20:54,S2,Store B,3,Laptop,2,254.98,Online,TX300026,C2,John,Maya,Evening,Monday,509.96
+17:17,S7,Store G,2,Printer,3,219.6,Debit Card,TX300027,C7,Jean,Caleb,Evening,Monday,658.8
+21:29,S3,Store C,6,Chair,6,311.11,Cash,TX300028,C3,Rick,Jordan,Evening,Thursday,1866.66
+15:13,S7,Store G,3,Laptop,5,41.09,Gift Card,TX300029,C7,Jean,Caleb,Afternoon,Tuesday,205.45
+9:43,S2,Store B,7,Phone,6,193.95,Gift Card,TX300030,C2,John,Maya,Morning,Thursday,1163.7
+15:22,S2,Store B,6,Chair,1,177.74,Credit Card,TX300031,C2,John,Maya,Afternoon,Wednesday,177.74
+20:27,S4,Store D,7,Phone,1,152.05,Debit Card,TX300032,C4,Ava,Elena,Evening,Friday,152.05
+11:21,S5,Store E,2,Printer,7,139.58,Gift Card,TX300033,C5,Sarah,Marcus,Morning,Tuesday,977.06
+20:03,S9,Store I,6,Chair,3,242.83,Debit Card,TX300034,C9,Daniel,Xavier,Evening,Thursday,728.49
+16:46,S7,Store G,4,Monitor,8,191.77,Debit Card,TX300035,C7,Jean,Caleb,Afternoon,Friday,1534.16
+13:50,S5,Store E,7,Phone,3,335.3,Gift Card,TX300036,C5,Sarah,Marcus,Afternoon,Tuesday,1005.9
+19:25,S2,Store B,1,Tablet,9,270.32,Gift Card,TX300037,C2,John,Maya,Evening,Sunday,2432.88
+20:39,S4,Store D,5,Desk,4,256.29,Debit Card,TX300038,C4,Ava,Elena,Evening,Thursday,1025.16
+13:50,S7,Store G,3,Laptop,1,314.48,Gift Card,TX300039,C7,Jean,Caleb,Afternoon,Friday,314.48
+21:33,S4,Store D,3,Laptop,2,347.71,Online,TX300040,C4,Ava,Elena,Evening,Saturday,695.42
+15:39,S8,Store H,2,Printer,5,63.06,Cash,TX300041,C8,Andrew,Isabella,Afternoon,Thursday,315.3
+17:10,S9,Store I,3,Laptop,4,234.54,Credit Card,TX300042,C9,Daniel,Xavier,Evening,Friday,938.16
+14:08,S2,Store B,2,Printer,2,43.42,Cash,TX300043,C2,John,Maya,Afternoon,Sunday,86.84
+16:33,S10,Store J,7,Phone,10,137.23,Gift Card,TX300044,C10,Noah,Naomi,Afternoon,Wednesday,1372.3
+18:22,S6,Store F,6,Chair,7,124.76,Gift Card,TX300045,C6,Larry,Tom,Evening,Friday,873.32
+17:54,S2,Store B,1,Tablet,3,88.91,Online,TX300046,C2,John,Maya,Evening,Monday,266.73
+10:08,S9,Store I,7,Phone,4,206.84,Online,TX300047,C9,Daniel,Xavier,Morning,Tuesday,827.36
+19:51,S4,Store D,2,Printer,10,20.98,Cash,TX300048,C4,Ava,Elena,Evening,Friday,209.8
